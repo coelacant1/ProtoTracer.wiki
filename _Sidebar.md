@@ -1,7 +1,5 @@
 - [Hardware Requirements and Use Cases](Hardware-Requirements-and-Use-Cases)
 - [Creating a controller](Creating-a-custom-controller)
-  - [Rendering the camera](Rendering-the-Camera)
-  - [Writing to the display](Writing-to-the-Display)
 - [Using an existing controller](Using-an-Existing-Controller)
   - [Kaiborg V1 controller](Kaiborg-V1-controller)
   - [Kaiborg V1.1 controller](Kaiborg-V1.1-Controller)
