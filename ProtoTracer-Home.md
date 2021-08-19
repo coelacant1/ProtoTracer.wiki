@@ -3,19 +3,19 @@ Welcome to the ProtoTracer wiki! Here you will find information on how to set up
 In the following pages you will learn everything you'll need to run this project:
 - Hardware Requirements and Use Cases
 - [Creating a controller](wiki/Creating-a-custom-controller)
-  - Creating and importing the CSV for pixel locations and ordering
-  - Rendering the camera
-  - Writing to the display
-- Using an existing controller
-  - Kaiborg V1 controller
-  - Kaiborg V1.1 controller
-  - ProtoDR controller
-- Creating an animation
-  - Adding (.OBJ) objects with UV maps
-  - Adding (.FBX) objects with blend shapes
-  - Adding image materials
-  - Adding gif materials
-  - Creating a shader material
+  - [Creating and importing the pixel map](wiki/Creating-and-Importing-the-Pixel-Map)
+  - [Rendering the camera](wiki/)
+  - [Writing to the display](wiki/)
+- [Using an existing controller](wiki/)
+  - [Kaiborg V1 controller](wiki/)
+  - [Kaiborg V1.1 controller](wiki/)
+  - [ProtoDR controller](wiki/)
+- [Creating an animation](wiki/)
+  - [Adding (.OBJ) objects with UV maps](wiki/)
+  - [Adding (.FBX) objects with blend shapes](wiki/)
+  - [Adding image materials](wiki/)
+  - [Adding gif materials](wiki/)
+  - [Creating a shader material](wiki/)
   - Modifying 3D Objects
   - Keyframing animations
 
