@@ -1,0 +1,15 @@
+Welcome to the ProtoTracer wiki! Here you will find information on how to set up the ProtoTracer, add 3d objects, and materials.
+
+In the following pages you will learn everything you'll need to run this project:
+- Creating a controller
+  - Creating and importing the CSV for pixel locations and ordering
+  - Rendering the camera and writing to the display
+- Creating an animation
+  - Adding (.OBJ) objects with UV maps
+  - Adding (.FBX) objects with blend shapes
+  - Adding image materials
+  - Adding gif materials
+  - Creating a shader material
+  - Modifying 3D Objects
+  - Keyframing animations
+
