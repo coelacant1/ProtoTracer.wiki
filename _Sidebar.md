@@ -1,6 +1,5 @@
 - [Hardware Requirements and Use Cases](Hardware-Requirements-and-Use-Cases)
 - [Creating a controller](Creating-a-custom-controller)
-  - [Creating and importing the pixel map](Creating-and-Importing-the-Pixel-Map)
   - [Rendering the camera](Rendering-the-Camera)
   - [Writing to the display](Writing-to-the-Display)
 - [Using an existing controller](Using-an-Existing-Controller)
