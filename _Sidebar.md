@@ -1,4 +1,3 @@
-- [Hardware Requirements and Use Cases](Hardware-Requirements-and-Use-Cases)
 - [Creating a controller](Creating-a-custom-controller)
 - [Using an existing controller](Using-an-Existing-Controller)
 - [Creating an animation](Creating-an-Animation)
