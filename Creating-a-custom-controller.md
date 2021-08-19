@@ -1,4 +1,3 @@
-UNFINISHED
 # Controller Overview
 
 A controller defines the pixel locations, offsets, and rotations for the cameras i.e. displays in software and the method for writing this data to the hardware displays.
