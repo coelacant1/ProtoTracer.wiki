@@ -16,6 +16,6 @@ In the following pages you will learn everything you'll need to run this project
   - [Adding image materials](wiki/)
   - [Adding gif materials](wiki/)
   - [Creating a shader material](wiki/)
-  - Modifying 3D Objects
-  - Keyframing animations
+  - [Modifying 3D Objects](wiki/)
+  - [Keyframing animations](wiki/)
 
