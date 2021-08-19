@@ -3,7 +3,8 @@ Welcome to the ProtoTracer wiki! Here you will find information on how to set up
 In the following pages you will learn everything you'll need to run this project:
 - [Creating a controller](wiki/Creating-a-custom-controller)
   - Creating and importing the CSV for pixel locations and ordering
-  - Rendering the camera and writing to the display
+  - Rendering the camera
+  - Writing to the display
 - Using an existing controller
   - Kaiborg V1 controller
   - Kaiborg V1.1 controller
