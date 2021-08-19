@@ -1,0 +1,2 @@
+### Questions?
+Any recommendations on additional information to add can be requested in the discussions tab. If you have additional questions, you can @ me in my [Discord server](https://discord.gg/YwaWnhJ) or on direct message me on [Twitter](https://twitter.com/Coelacant1).
