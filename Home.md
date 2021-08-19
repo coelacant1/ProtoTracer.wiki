@@ -4,6 +4,10 @@ In the following pages you will learn everything you'll need to run this project
 - Creating a controller
   - Creating and importing the CSV for pixel locations and ordering
   - Rendering the camera and writing to the display
+- Using an existing controller
+  - Kaiborg V1 controller
+  - Kaiborg V1.1 controller
+  - ProtoDR controller
 - Creating an animation
   - Adding (.OBJ) objects with UV maps
   - Adding (.FBX) objects with blend shapes
