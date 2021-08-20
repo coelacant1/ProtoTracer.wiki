@@ -1,5 +1,3 @@
-Unfinished
-
 # Animations
 What is an Animation? The Animation parent object contains a scene, and at least one Object3D instance. The Animation object is meant to allow easy switching between multiple animations. Animations can be faded in, faded out, and require updating every frame to calculate the internal changes that are either mapped to sensors, KeyframeTracks, or FunctionGenerators.
 
