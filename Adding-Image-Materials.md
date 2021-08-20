@@ -1,5 +1,3 @@
-UNFINISHED
-
 # Image Material
 The image material allows you to use a converted picture as a material mapped with the frontal perspective to an Object3D instance. To create an Image material, open the [ProtoTracerImageConverter](https://github.com/coelacant1/ProtoTracerImageConverter) project. Change the top lines of the python code to match your input file name, output file name, palettized picture output name, and class name:
 ```python
