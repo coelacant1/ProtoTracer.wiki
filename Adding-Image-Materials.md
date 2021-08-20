@@ -31,7 +31,7 @@ const uint8_t CoelaToot::rgbColors[] PROGMEM = {0...0};
 ```
 
 # Image Material Usage
-The created C++ file can be included and instantiated. The default constructed takes two Vecto2D objects as parameters. The first specifies the XY size in millimeters, the second is the position offset from origin. The material can be applied to any number of objects and its parameters can be changed:
+The created C++ file can be included and instantiated. The default constructer takes two Vecto2D objects as parameters. The first specifies the XY size in millimeters, the second is the position offset from origin. The material can be applied to any number of objects and its parameters can be changed:
 ```C++
 #include "Flash\Images\CoelaToot.h"
 
